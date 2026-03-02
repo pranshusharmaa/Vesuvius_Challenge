@@ -62,7 +62,7 @@ Labels are expected to be:
 
 ### 1) Setup folders
 
-```bash
+bash
 mkdir -p /workspace/data /workspace/patches96 /workspace/ckpts_combo8 /workspace/code
 
 Put your dataset under:
@@ -188,11 +188,5 @@ Train for 2 to 3 epochs with AMP (target: under 1 hour on H100)
 Upload checkpoint to Kaggle dataset
 
 Run Kaggle inference notebook and submit
-
-License
-
-MIT or your preferred license.
-
-Acknowledgements
 
 Built for Kaggle Vesuvius surface detection workflows and rapid GPU iteration.
